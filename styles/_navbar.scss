@@ -1,0 +1,22 @@
+.navbar {
+  background-color: $primary-color;
+  padding: 10px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  margin: 0.5rem;
+
+  ul {
+    list-style: none;
+    @include centrar;
+
+    li {
+      margin: 0 1rem;
+
+      a {
+        color: white;
+        text-decoration: none;
+      }
+    }
+  }
+}
